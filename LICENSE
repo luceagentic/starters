@@ -1,0 +1,56 @@
+路澄 LUCE · Agentic Starters — LICENSE
+© 2026 路澄 LUCE (luceagentic.com). Created by Sean Weng.
+
+This repository contains two separately-licensed components.
+
+================================================================================
+COMPONENT 1 — Starter pack instructions
+Files: cc/init.md, codex/init.md, README.md
+License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+         International (CC BY-NC-ND 4.0)
+================================================================================
+
+You are free to:
+  - Download and install these files.
+  - Use them for personal or non-commercial purposes.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit to 路澄 LUCE.
+  - NonCommercial — You may not use the material for commercial purposes
+    without prior written permission from 路澄 LUCE.
+  - NoDerivatives — If you remix, transform, or build upon the material,
+    you may not distribute the modified material.
+
+Full legal text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+For commercial licensing inquiries, contact: luceagentic.com
+
+================================================================================
+COMPONENT 2 — Pre-built SKILL.md templates
+Scope: The two skill templates embedded inside cc/init.md and codex/init.md,
+       delimited by ~~~skill-template:<slug>~~~ ... ~~~end-skill-template~~~
+       (currently: code-review, decision-record)
+License: MIT
+================================================================================
+
+MIT License
+
+Copyright (c) 2026 路澄 LUCE
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of these skill templates and associated documentation files (the "Templates"),
+to deal in the Templates without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Templates, and to permit persons to whom the Templates are
+furnished to do so, subject to the following condition:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Templates.
+
+THE TEMPLATES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE TEMPLATES OR THE USE OR OTHER DEALINGS IN THE
+TEMPLATES.
